@@ -1,0 +1,40 @@
+body{
+  padding: 10px;
+  margin: 0px;
+
+  #section {
+    background: red;
+    display: flex;
+    justify-content:space-around;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+ 
+}
+
+img {
+  /* This can't be larger than 500 */
+  width: 200px;
+  /* height: 1000px; */
+}
+
+
+h1 {
+  display: inline;
+}
+
+.title {
+	color: rgb(244, 46, 46);
+
+ 
+}
+
+.product {
+  color: #4b22bd;
+  font-size: x-large;
+  flex: 1;
+}
+
+#this-one {
+  font-size: x-large;
+}
